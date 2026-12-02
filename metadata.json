@@ -1,0 +1,6 @@
+{
+  "name": "SITHU ROUTINE",
+  "description": "Gaming-inspired daily routine, gaming time tracker, and progress PWA in Sinhala and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
